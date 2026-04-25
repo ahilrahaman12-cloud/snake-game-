@@ -86,3 +86,4 @@ if __name__ == "__main__":
     window = tk.Tk()
     SnakeGame(window)
     window.mainloop()
+
